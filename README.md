@@ -1,2 +1,2 @@
 # Google_CyberSec_classProject
-Adventures while learning cybersecurity. Google cyber class follow along.
+Adventures in cybersecurity. Learning by doing projects. Google cyber class follow along.
